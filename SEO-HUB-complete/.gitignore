@@ -1,0 +1,76 @@
+# ============================================================
+# SECRETS - never commit these
+# ============================================================
+token.json
+token_*.json
+credentials.json
+client_secret*.json
+*client_secret*
+service-account*.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Streamlit secrets store
+.streamlit/secrets.toml
+
+# ============================================================
+# Python
+# ============================================================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ============================================================
+# Generated output - regenerate, do not version
+# ============================================================
+reports/
+uploads/
+outputs/
+runs/
+*.md.bak
+LOCAL-SEO-ANALYSIS-*.md
+SEO-AUDIT-*.md
+*.docx
+*.xlsx
+*.pdf
+!docs/**/*.pdf
+!assets/**/*.pdf
+
+# Local job scratch directories
+rankuno-seo-hub/
+.jobcache/
+*.sqlite
+*.sqlite3
+*.db
+
+# ============================================================
+# Editor and OS
+# ============================================================
+.vscode/
+!.vscode/settings.json.example
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ============================================================
+# Logs
+# ============================================================
+*.log
+logs/
